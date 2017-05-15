@@ -15,6 +15,18 @@ According to the [Dr. Sandro Jucá](http://lattes.cnpq.br/0543232182796499), thi
 
 ### Is it possible to use more (or one) seven-segment displays?
 
+Yes, it's possible. In the configuration file (`.ini`), simply include the list of pins in the `common_pins` configuration. As an example, for three pins:
+
+```
+common_pins = [5, 1, 2]
+```
+
+Or for a single pin:
+
+```
+common_pins = [5]
+```
+
 ### Changing the current pedalboard is too slow. Is that so? Is there no way to get this process done any faster?
 
 Unfortunately, that's the way it is. Because of the limitations of the technologies used and the way in which audio plugin management has been implemented, it is costly to download audio plugins from the previous pedalboard and load audio plugins from the current pedalboard.
