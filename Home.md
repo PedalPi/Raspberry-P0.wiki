@@ -27,6 +27,10 @@ Or for a single pin:
 common_pins = [5]
 ```
 
+### I noticed that when using Raspberry P0, there is a great use of processing. Is this because of what?
+
+Raspberry P0 uses an unofficial library to control displays of seven sections. The use of more than one display results in the need to use multiplexing. The implementation used to control the displays is deficient.
+
 ### Changing the current pedalboard is too slow. Is that so? Is there no way to get this process done any faster?
 
 Unfortunately, that's the way it is. Because of the limitations of the technologies used and the way in which audio plugin management has been implemented, it is costly to unload audio plugins from the previous pedalboard and load audio plugins from the current pedalboard.
