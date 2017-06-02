@@ -29,6 +29,8 @@ common_pins = [5]
 
 ### Changing the current pedalboard is too slow. Is that so? Is there no way to get this process done any faster?
 
-Unfortunately, that's the way it is. Because of the limitations of the technologies used and the way in which audio plugin management has been implemented, it is costly to download audio plugins from the previous pedalboard and load audio plugins from the current pedalboard.
+Unfortunately, that's the way it is. Because of the limitations of the technologies used and the way in which audio plugin management has been implemented, it is costly to unload audio plugins from the previous pedalboard and load audio plugins from the current pedalboard.
 
-Some strategies can be taken to facilitate the processing of audio plugins. The company [MOD Devices](https://moddevices.com/) in your Mod Duo device implemented **Pedalboard presets**, which allow you to swap different parameters settings for the same pedalboard.
+Some strategies can be taken to facilitate the processing of audio plugins. The company [MOD Devices](https://moddevices.com/) in your Mod Duo device implemented **Pedalboard presets**, which allow you to swap different parameters settings for the same pedalboard. PluginsManager (Raspberry P0 is included) tries to reuse the already used plugins when occurs current pedalboard change.
+
+A discussion on the subject can be found at https://forum.moddevices.com/t/any-news-about-the-time-gap-when-change-pedalboards/962
